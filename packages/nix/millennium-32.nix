@@ -11,7 +11,6 @@
   inputs,
   millennium-python ? pkgsi686Linux.python311,
   millennium-shims,
-  millennium-assets,
   millennium-frontend,
   ...
 }:

@@ -1,8 +1,10 @@
 {
+  pkgsi686Linux,
+  cacert,
+  millennium-python ? pkgsi686Linux.python311,
+
   lib,
   stdenv,
-  callPackage,
-  fetchFromGitHub,
 
   inputs,
   millennium-shims,
